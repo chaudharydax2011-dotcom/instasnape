@@ -1,0 +1,11 @@
+/.idea/
+/.vscode/
+node_modules/
+vendor/
+.env
+.DS_Store
+*.log
+composer.phar
+core/cookies/*.json
+proxies/log.txt
+proxies/proxies.txt
